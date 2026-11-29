@@ -592,3 +592,30 @@
 
   document.addEventListener("DOMContentLoaded", initSocietyDirectory);
 })();
+// Update Navbar "Portal Login" button when a user is logged in
+document.addEventListener("DOMContentLoaded", () => {
+  const loginBtn = document.querySelector(".nav-cta");
+  if (!loginBtn) return;
+
+  const storedUser =
+    localStorage.getItem("ncs_current_user") ||
+    localStorage.getItem("nexus_user") ||
+    localStorage.getItem("loggedInUser");
+
+  if (storedUser) {
+    let displayName = "Dashboard";
+    try {
+      const parsed = JSON.parse(storedUser);
+      if (parsed && (parsed.name || parsed.fullName)) {
+        displayName = parsed.name || parsed.fullName;
+      }
+    } catch (e) {
+      if (typeof storedUser === "string" && storedUser.length < 25) {
+        displayName = storedUser;
+      }
+    }
+    const isSubpage = window.location.pathname.includes("/pages/");
+    loginBtn.textContent = displayName;
+    loginBtn.href = isSubpage ? "dashboard.html" : "pages/dashboard.html";
+  }
+});
