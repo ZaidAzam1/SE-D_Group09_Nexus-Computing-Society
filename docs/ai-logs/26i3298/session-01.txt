@@ -1,0 +1,55 @@
+Conversation Log
+Build Page 1 (Home Page) for the Nexus Computing Society university portal in index.html (at the root folder), with styling in css/home-directory.css and interactivity in js/home-directory.js.
+
+Strict Technical Constraints (Follow Strictly):
+
+Use ONLY pure HTML5 (<header>, <nav>, <main>, <section>, <article>, <footer>), pure CSS3 (custom CSS with Flexbox, Grid, and media queries—do NOT use Tailwind CSS, Bootstrap, or any external CSS/icon CDNs), and pure Vanilla JavaScript (no jQuery, React, or external libraries).
+
+Use relative paths from the root folder: css/home-directory.css, js/home-directory.js, images/logo.png, and pages/... for links to other pages.
+
+Match this exact color palette using CSS variables: Pure White #FFFFFF page background, Light Slate #F8FAFC cards, #E2E8F0 borders, Midnight Ink #090A0F primary text, Slate #475569 secondary text, and Electric Lime #84CC16 (hover #A3E635, dark accent #4D7C0F) for buttons, badges, and highlights.
+
+Required Page Sections & JavaScript Features for index.html:
+
+Sticky Header & Navigation (Responsive & Accessible): Build a sticky top navigation bar with the Nexus Computing Society logo, a working mobile hamburger menu toggle in Vanilla JS, links to all portal pages (index.html, pages/directory.html, pages/society-details.html, pages/events.html, pages/event-details.html, pages/event-register.html, pages/login.html, pages/dashboard.html, pages/profile.html, pages/join-society.html, pages/membership-status.html, pages/my-societies.html, pages/announcements.html, pages/gallery.html, pages/contact.html), and a matching society footer.
+
+Live Announcement Banner: A top notice strip showing the latest society alert with a link to pages/announcements.html.
+
+Hero Section & Live Hackathon Countdown Timer (Logic & Calculation):
+
+Hero heading ("Where Campus Coders & Innovators Converge"), society mission tagline, and two action buttons: "Explore Societies" (links to pages/directory.html) and "Join a Wing" (links to pages/join-society.html).
+
+A featured event card for Nexus CodeRush 2026 Hackathon (Dec 12, 2026) with a real-time Vanilla JavaScript countdown timer updating days, hours, minutes, and seconds every second, plus a button linking to pages/event-register.html.
+
+Stats & Preview Grids (Data & Display):
+
+4 society highlight cards (825+ Active Members, 6 Technical Wings, 4 Annual Hackathons, 48+ Workshops).
+
+Featured Technical Wings preview section (3 cards: AI & ML Wing, Competitive Programming Club, Cyber Security Wing) rendered dynamically from a JavaScript array with buttons linking to pages/society-details.html and pages/join-society.html.
+
+Upcoming Events preview section (2 cards) linking to pages/events.html.
+
+Listing the repository files to check existing structure and assets.
+
+Running link, markup, and JavaScript syntax verification checks.
+
+Verifying rendered DOM and JavaScript execution in headless Microsoft Edge.
+
+Built Page 1 (Home Page) for the Nexus Computing Society university portal using pure HTML5, pure CSS3, and pure Vanilla JavaScript with zero external libraries or CDNs.
+
+Files Created / Prepared
+index.html — Semantic HTML5 page (<header>, <nav>, <main>, <section>, <article>, <footer>) with relative root paths.
+css/home-directory.css — Custom CSS3 Flexbox, Grid, and responsive media queries using the exact CSS variable palette (#FFFFFF, #F8FAFC, #E2E8F0, #090A0F, #475569, #84CC16, #A3E635, #4D7C0F).
+js/home-directory.js — Vanilla JavaScript for navigation controls, the live countdown timer, and dynamic wing card rendering.
+images/logo.png — Converted and cropped from the existing images/logo.jpg (490x356) so the images/logo.png path resolves cleanly.
+Implemented Sections & Features
+Live Announcement Banner: Top notice strip highlighting Nexus CodeRush 2026 registration with a link to pages/announcements.html.
+Sticky Header, Mobile Navigation & Matching Footer: Sticky <header> with images/logo.png, accessible mobile hamburger menu toggle (#nav-toggle / #primary-navigation with aria-expanded, outside-click, Escape, and resize handling), dropdown groups containing links to all 15 portal pages (index.html, pages/directory.html, pages/society-details.html, pages/events.html, pages/event-details.html, pages/event-register.html, pages/login.html, pages/dashboard.html, pages/profile.html, pages/join-society.html, pages/membership-status.html, pages/my-societies.html, pages/announcements.html, pages/gallery.html, pages/contact.html), and a matching multi-column <footer> containing all 15 links.
+Hero & Live Hackathon Countdown: Heading "Where Campus Coders & Innovators Converge", tagline, "Explore Societies" (pages/directory.html) and "Join a Wing" (pages/join-society.html) buttons, plus the Nexus CodeRush 2026 Hackathon (Dec 12, 2026) featured card with a 1-second interval Vanilla JS timer (#cd-days, #cd-hours, #cd-minutes, #cd-seconds) and CTA to pages/event-register.html.
+Society Highlights & Previews:
+4 stat cards (825+ Active Members, 6 Technical Wings, 4 Annual Hackathons, 48+ Workshops).
+Featured Technical Wings grid (#featured-wings-grid) dynamically populated from the FEATURED_WINGS array in js/home-directory.js (AI & ML Wing, Competitive Programming Club, Cyber Security Wing) with buttons linking to pages/society-details.html and pages/join-society.html.
+Upcoming Events preview grid with 2 event cards linking to pages/events.html.
+Verification
+Verified via PowerShell that all 15 required href targets appear in both <nav> and <footer>, 0 external http(s):// URLs exist across HTML/CSS/JS, and all semantic HTML5 tags and local assets exist.
+Verified live DOM execution in headless Microsoft Edge (--dump-dom), confirming the countdown timer populated live values (15 days, 16 hours, 54 minutes, 29 seconds) and #featured-wings-grid rendered all 3 .wing-card articles dynamically.
