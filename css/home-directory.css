@@ -1497,3 +1497,25 @@ h1, h2, h3, p {
     justify-content: space-between;
   }
 }
+/* Force consistent dark footer across all 15 portal pages */
+.site-footer {
+  background-color: #0F172A !important;
+  color: #F8FAFC !important;
+  border-top: 1px solid #1E293B !important;
+}
+
+.site-footer .brand-name,
+.site-footer .footer-heading {
+  color: #FFFFFF !important;
+}
+
+.site-footer .brand-sub,
+.site-footer .footer-about,
+.site-footer .footer-list a,
+.site-footer .footer-bottom p {
+  color: #CBD5E1 !important;
+}
+
+.site-footer .footer-list a:hover {
+  color: #84CC16 !important;
+}
